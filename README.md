@@ -163,13 +163,6 @@ mall-shopper-segmentation-unsupervised-learning/
 https://github.com/tanaaz0212/mall-shopper-segmentation-unsupervised-learning
 ```
 
-
-Open the following notebook:
-
-`MallShopperSegmentation_UnsupervisedLearning.ipynb`
-
-Run all cells from top to bottom to reproduce the analysis.
-
 ## Project Deliverables
 
 - Fully executed Jupyter Notebook.
