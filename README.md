@@ -157,29 +157,12 @@ mall-shopper-segmentation-unsupervised-learning/
 
 ## Installation and Setup
 
-### Step 1: Clone the Repository
+### Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/mall-shopper-segmentation-unsupervised-learning.git
+https://github.com/tanaaz0212/mall-shopper-segmentation-unsupervised-learning
 ```
 
-### Step 2: Open the Project Folder
-
-```bash
-cd mall-shopper-segmentation-unsupervised-learning
-```
-
-### Step 3: Install Required Libraries
-
-```bash
-pip install -r requirements.txt
-```
-
-### Step 4: Launch Jupyter Notebook
-
-```bash
-jupyter notebook
-```
 
 Open the following notebook:
 
